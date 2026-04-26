@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F67F9C7B-AB71-498D-7C05-95D3CD601BF6}|flatfile_extraction.dtproj|C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\SCD_Customers.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{F67F9C7B-AB71-498D-7C05-95D3CD601BF6}|flatfile_extraction.dtproj|solutionrelative:SCD_Customers.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F67F9C7B-AB71-498D-7C05-95D3CD601BF6}|flatfile_extraction.dtproj|C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\Loop_files.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{F67F9C7B-AB71-498D-7C05-95D3CD601BF6}|flatfile_extraction.dtproj|solutionrelative:Loop_files.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F67F9C7B-AB71-498D-7C05-95D3CD601BF6}|flatfile_extraction.dtproj|C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\flatfile.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{F67F9C7B-AB71-498D-7C05-95D3CD601BF6}|flatfile_extraction.dtproj|solutionrelative:flatfile.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F67F9C7B-AB71-498D-7C05-95D3CD601BF6}|flatfile_extraction.dtproj|C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\load_by_SSIS.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{F67F9C7B-AB71-498D-7C05-95D3CD601BF6}|flatfile_extraction.dtproj|solutionrelative:load_by_SSIS.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "load_by_SSIS.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\load_by_SSIS.dtsx",
+              "RelativeDocumentMoniker": "load_by_SSIS.dtsx",
+              "ToolTip": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\load_by_SSIS.dtsx [Design]",
+              "RelativeToolTip": "load_by_SSIS.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-04-26T08:30:39.445Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SCD_Customers.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\SCD_Customers.dtsx",
+              "RelativeDocumentMoniker": "SCD_Customers.dtsx",
+              "ToolTip": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\SCD_Customers.dtsx [Design]",
+              "RelativeToolTip": "SCD_Customers.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-04-25T22:13:21.367Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "flatfile.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\flatfile.dtsx",
+              "RelativeDocumentMoniker": "flatfile.dtsx",
+              "ToolTip": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\flatfile.dtsx [Design]",
+              "RelativeToolTip": "flatfile.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-04-26T08:30:41.483Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Loop_files.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\Loop_files.dtsx",
+              "RelativeDocumentMoniker": "Loop_files.dtsx",
+              "ToolTip": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\flatfile_extraction\\Loop_files.dtsx [Design]",
+              "RelativeToolTip": "Loop_files.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-04-25T17:31:32.851Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

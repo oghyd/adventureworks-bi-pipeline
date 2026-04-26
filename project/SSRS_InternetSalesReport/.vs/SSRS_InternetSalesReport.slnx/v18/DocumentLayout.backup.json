@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\SSRS_InternetSalesReport\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ADCB39-0005-25D2-4B95-3A8AB8FC94CB}|SSRS_InternetSalesReport.rptproj|C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\SSRS_InternetSalesReport\\InternetSalesByCountryAndYear.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{A1ADCB39-0005-25D2-4B95-3A8AB8FC94CB}|SSRS_InternetSalesReport.rptproj|solutionrelative:InternetSalesByCountryAndYear.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InternetSalesByCountryAndYear.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\SSRS_InternetSalesReport\\InternetSalesByCountryAndYear.rdl",
+              "RelativeDocumentMoniker": "InternetSalesByCountryAndYear.rdl",
+              "ToolTip": "C:\\Users\\oghyd\\Desktop\\uni\\3eme_annee\\S6\\BUISNESS INTELLIGENCE\\projectBIDwH2526\\PROJECT\\SSRS_InternetSalesReport\\InternetSalesByCountryAndYear.rdl [Design]",
+              "RelativeToolTip": "InternetSalesByCountryAndYear.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-26T19:33:52.904Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
