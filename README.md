@@ -39,30 +39,30 @@ The end deliverable is a multi-layered data product: a relational warehouse for 
 ## Architecture
 
 ```
-┌─────────────────────┐                               ┌──────────────────────────┐
-│ AdventureWorks      │                               │ stg.CustomerInformation  │
-│   2022 (OLTP)       │                               │ (staging in sample_dw)   │
-└──────────┬──────────┘                               └────────────┬─────────────┘
-           │                                                       │
-           │ (Lab 1, Lab 2)                                        │ (Lab 2 SCD)
-           ▼                                                       ▼
-┌─────────────────────┐    SSIS packages       ┌──────────────────────────────┐
-│ AdventureWorksDW    │ ───────────────────▶   │      sample_dw (custom DW)    │
+┌─────────────────────┐                          ┌──────────────────────────┐
+│ AdventureWorks      │                          │ stg.CustomerInformation  │
+│   2022 (OLTP)       │                          │ (staging in sample_dw)   │
+└──────────┬──────────┘                          └────────────┬─────────────┘
+           │                                                  │
+           │ (Lab 1, Lab 2)                                   │ (Lab 2 SCD)
+           ▼                                                  ▼
+┌─────────────────────┐    SSIS packages       ┌───────────────────────────────┐
+│ AdventureWorksDW    │ ───────────────────▶  │      sample_dw (custom DW)    │
 │   2022 (DW)         │                        │  Customers, Products,         │
 └──────────┬──────────┘                        │  Dates, InternetSales         │
            │                                   └──────────────┬────────────────┘
            │ (Lab 3 cube source)                              │
            ▼                                                  │
 ┌──────────────────────────────────────┐                      │
-│ SSAS_InternetSalesCube                │                      │
-│ (SSAS Multidimensional)               │                      │
-│ Cube on AdventureWorksDW2022          │                      │
+│ SSAS_InternetSalesCube                │                     │
+│ (SSAS Multidimensional)               │                     │
+│ Cube on AdventureWorksDW2022          │                     │
 └──────────────┬───────────────────────┘                      │
                │                                              │
                ▼                                              │
 ┌──────────────────────────────────────┐                      │
-│ SSRS_InternetSalesReport              │                      │
-│ (paginated report on the cube)        │                      │
+│ SSRS_InternetSalesReport              │                     │
+│ (paginated report on the cube)        │                     │
 └──────────────────────────────────────┘                      │
                                                               │
                           (warehouse used by SCD logic + future reports)
@@ -81,13 +81,13 @@ projectBIDwH2526/
 │
 ├── README.md                              # This file
 │
-├── LABS/                                  # Original lab handouts
+├── labs/                                  # Original lab handouts
 │   ├── Lab0.pdf
 │   ├── Lab1.pdf
 │   ├── Lab2.pdf
 │   └── Lab3.pdf
 │
-├── PROJECT/                               # All Visual Studio projects
+├── project/                               # All Visual Studio projects
 │   ├── flatfile_extraction/               # SSIS project (Labs 1 & 2)
 │   │   ├── flatfile.dtsx                  # Lab 1 B — single-file load
 │   │   ├── Loop_files.dtsx                # Lab 1 C — Foreach Loop
@@ -109,7 +109,7 @@ projectBIDwH2526/
 │       ├── InternetSalesCubeDS.rds        # Shared data source pointing at cube
 │       └── InternetSalesByCountryAndYear.rdl
 │
-├── Sample Data/                           # Flat-file inputs for Lab 1
+├── sample_data/                           # Flat-file inputs for Lab 1
 │   ├── SampleCurrencyData.txt             # Lab 1 Section B input
 │   └── Currency_*.txt                     # Lab 1 Section C input (12 files)
 │
@@ -401,182 +401,6 @@ A condensed reference of the questions answered across the labs.
 - **Geography on Customer dim:** Yes, possible because `DimCustomer` has an FK to `DimGeography`. Advantages: fewer dimensions to traverse, single drilldown hierarchy, better cube performance.
 - **Cube wizard's measure-group suggestion:** Heuristic-based (looks for `Fact*` naming and outgoing FKs). Not always perfect — verify each candidate has aggregatable numeric columns.
 - **Two ways to browse a cube:** (1) Dimension Designer's Browser tab — single dimension only. (2) Cube Designer's Browser tab — pivot-table interface with measures and multiple dimensions.
-
----
-
-## Publishing to GitHub from Windows
-
-You have Git installed; the steps below assume Git Bash, PowerShell, or any Windows terminal will work.
-
-### 1. Decide on repository structure
-
-**Recommendation: a single repository** containing all three projects + scripts + the report. Reasons:
-- The labs are interdependent (Lab 2 builds on Lab 1, Lab 3 reads data Lab 2 created).
-- A single README ties everything together.
-- Simpler to clone for someone reviewing your work.
-
-### 2. Rename folders to be Git-friendly (optional but recommended)
-
-Two cosmetic issues with the current folder names:
-- `Sample Data/` contains a space — Git handles spaces but they cause friction in URLs and CI tools. Consider renaming to `sample_data/`.
-- The root folder `BUISNESS INTELLIGENCE` (one level up) has a typo — it should be `BUSINESS INTELLIGENCE`. Worth fixing before going public.
-
-If you rename `Sample Data/` to `sample_data/`, update any SSIS packages or scripts that reference it.
-
-### 3. Create the `.gitignore` file
-
-In the project root (`projectBIDwH2526/`), create a file called `.gitignore` with this content. This prevents Visual Studio's build artifacts, temporary files, and macOS metadata from being committed.
-
-```gitignore
-# ============================
-# Visual Studio
-# ============================
-.vs/
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-*.csproj.user
-bin/
-obj/
-*.opensdf
-*.sdf
-*.cachefile
-*.VC.db
-*.VC.opendb
-
-# ============================
-# SSIS / SSAS / SSRS specific
-# ============================
-*.ispac
-*.dwproj.user
-*.rptproj.user
-*.dtsx.user
-
-# ============================
-# SQL Server local files
-# ============================
-*.mdf
-*.ldf
-*.bak
-*.ndf
-
-# ============================
-# LaTeX build artifacts (if you add the report later)
-# ============================
-*.aux
-*.log
-*.out
-*.toc
-*.lof
-*.lot
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.synctex(busy)
-*.bbl
-*.blg
-
-# ============================
-# OS junk
-# ============================
-__MACOSX/
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# ============================
-# Editor / IDE
-# ============================
-.idea/
-.vscode/
-*.swp
-*~
-
-# ============================
-# Project-specific large files (uncomment if needed)
-# ============================
-# AdventureWorks*.bak
-```
-
-> ⚠️ **Important:** the `__MACOSX/` line specifically excludes the macOS-generated metadata folder you have in your tree. It serves no purpose on Windows and shouldn't be committed.
-
-### 4. Initialize Git locally
-
-Open a terminal in your project root. The simplest way: open File Explorer at the `projectBIDwH2526/` folder, right-click in empty space → **Open in Terminal** (or **Git Bash Here** if you have Git for Windows).
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: BI project Labs 1-3 complete"
-```
-
-### 5. Create the GitHub repository
-
-Two options:
-
-**Option A: GitHub CLI** (if you have `gh` installed):
-```bash
-gh repo create BI-DataWarehouse-Project --public --source=. --remote=origin --push
-```
-
-**Option B: GitHub web** (no CLI needed):
-1. Go to <https://github.com/new>
-2. Repository name: `BI-DataWarehouse-Project` (or any name you like)
-3. Choose **Public** or **Private**
-4. **Do not** check "Initialize with README" (you already have one)
-5. Click **Create repository**
-6. Copy the URL shown on the next page (e.g., `https://github.com/yourname/BI-DataWarehouse-Project.git`)
-
-Then in your terminal:
-```bash
-git remote add origin https://github.com/yourname/BI-DataWarehouse-Project.git
-git branch -M main
-git push -u origin main
-```
-
-### 6. Authenticate (first push only)
-
-GitHub will prompt for credentials. **Don't use your password** — GitHub disabled password auth for HTTPS in 2021. Use a Personal Access Token (PAT) instead:
-
-1. Go to <https://github.com/settings/tokens> → **Generate new token (classic)**
-2. Scope: check `repo` (full control of repositories)
-3. Generate → copy the token (it's shown only once)
-4. When Git prompts for password, paste the **token** instead of your password
-5. Windows Credential Manager will save it for future pushes
-
-### 7. Verify
-
-Refresh the GitHub page — you should see all your files. Specifically check:
-- ✅ `README.md` renders correctly on the repo home page
-- ✅ `.gitignore` is present and `.vs/`, `bin/`, `obj/`, `__MACOSX/` are NOT committed
-- ✅ Lab handouts (`LABS/Lab*.pdf`) are present
-- ✅ All `.dtsx`, `.dwproj`, `.rptproj` source files are present
-- ✅ All `.sql` scripts are in `scripts/`
-- ✅ Sample data files in `Sample Data/` are present
-
-### 8. Future updates
-
-After the initial push, your normal cycle is:
-```bash
-git add .
-git commit -m "Updated SCD package to handle inferred members"
-git push
-```
-
-### 9. What NOT to commit
-
-- ❌ The `.bak` files for AdventureWorks (200+ MB; users should download from Microsoft)
-- ❌ Your local SQL Server `.mdf`/`.ldf` files
-- ❌ `.vs/` folder, `bin/`, `obj/` (build artifacts — Visual Studio regenerates them)
-- ❌ `__MACOSX/` folder (macOS metadata — useless on Windows)
-- ❌ Personal connection strings or passwords (use SSIS package configurations or environment variables instead)
-
-### Bonus: making the repo look professional
-
-- Add a meaningful repository description (top-right of the GitHub repo page → settings gear)
-- Add topics: `business-intelligence`, `ssis`, `ssas`, `ssrs`, `data-warehouse`, `etl`, `olap`
-- Pin the repository on your GitHub profile if it's part of a portfolio
 
 ---
 
